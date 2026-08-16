@@ -1,0 +1,17 @@
+# 构建产物
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# 离线依赖（可由 requirements.txt 重建）
+.deps/
+
+# 临时文件
+_pane_*.png
+*.log
